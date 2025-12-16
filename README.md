@@ -1,0 +1,2 @@
+# ReAct-AI-Agent-with-Weather-News-Tools-LangChain-HuggingFace-
+ReAct AI Agent with Weather &amp; News Tools (LangChain, HuggingFace)  This project demonstrates a ReAct-style AI agent built from scratch using LangChain tools and a HuggingFace-hosted LLM. The agent can reason step by step, decide which tool to use, and combine multiple tool outputs to answer user queries such as current news and weather information.
